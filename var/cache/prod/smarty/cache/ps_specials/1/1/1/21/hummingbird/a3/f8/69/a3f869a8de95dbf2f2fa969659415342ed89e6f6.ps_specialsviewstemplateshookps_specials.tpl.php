@@ -1,0 +1,386 @@
+<?php
+/* Smarty version 4.5.5, created on 2025-11-09 10:51:38
+  from 'module:ps_specialsviewstemplateshookps_specials.tpl' */
+
+/* @var Smarty_Internal_Template $_smarty_tpl */
+if ($_smarty_tpl->_decodeProperties($_smarty_tpl, array (
+  'version' => '4.5.5',
+  'unifunc' => 'content_6910b88a0bef78_15822548',
+  'has_nocache_code' => false,
+  'file_dependency' => 
+  array (
+    '69eca6f7099f96303240f391e6c6743858b25719' => 
+    array (
+      0 => 'module:ps_specialsviewstemplateshookps_specials.tpl',
+      1 => 1762624260,
+      2 => 'module',
+    ),
+    '9a5e24302621bb71535f8d8d42ade2a3a717b343' => 
+    array (
+      0 => 'C:\\xampp\\htdocs\\prestashop\\themes\\hummingbird\\templates\\components\\section-title.tpl',
+      1 => 1762624258,
+      2 => 'file',
+    ),
+    '1a59eedd8a0483616c7f473d75fbec5d3c6b8027' => 
+    array (
+      0 => 'C:\\xampp\\htdocs\\prestashop\\themes\\hummingbird\\templates\\catalog\\_partials\\productlist.tpl',
+      1 => 1762624259,
+      2 => 'file',
+    ),
+    '1eed2a2d84252a823d418a0efb6de98988557cea' => 
+    array (
+      0 => 'C:\\xampp\\htdocs\\prestashop\\themes\\hummingbird\\templates\\catalog\\_partials\\miniatures\\product.tpl',
+      1 => 1762624259,
+      2 => 'file',
+    ),
+    '5893049740c904b8d7d7cfded8c46a12512ab5de' => 
+    array (
+      0 => 'C:\\xampp\\htdocs\\prestashop\\themes\\hummingbird\\templates\\catalog\\_partials\\product-flags.tpl',
+      1 => 1762624259,
+      2 => 'file',
+    ),
+    '2ea4b877130c33b388e54ffc6aebc6f45a43dbdb' => 
+    array (
+      0 => 'C:\\xampp\\htdocs\\prestashop\\themes\\hummingbird\\templates\\components\\qty-input.tpl',
+      1 => 1762624258,
+      2 => 'file',
+    ),
+  ),
+  'cache_lifetime' => 31536000,
+),true)) {
+function content_6910b88a0bef78_15822548 (Smarty_Internal_Template $_smarty_tpl) {
+?>
+<section class="sale-products mt-3">
+    <div class="container">
+        
+
+  <h2 class="h2 section-title">En oferta</h2>
+
+        
+<div class="products row">
+      
+
+  <article
+    class="product-miniature js-product-miniature col-12 col-xs-6 col-lg-4 col-xl-3"
+    data-id-product="2"
+    data-id-product-attribute="9"
+  >
+    <div class="card">
+      <a href="https://localhost/prestashop/2-9-brown-bear-printed-sweater.html#/1-tamano-s" class="product-miniature__link">
+        
+  <ul class="product-flags js-product-flags">
+          <li class="badge discount">-20%</li>
+          <li class="badge new">Nuevo</li>
+      </ul>
+
+
+        
+          <div class="product-miniature__image-container thumbnail-container">
+                          <picture>
+                
+                
+                <img
+                  class="product-miniature__image card-img-top"
+                  srcset="
+                    https://localhost/prestashop/21-default_xs/brown-bear-printed-sweater.jpg 120w,
+                    https://localhost/prestashop/21-default_m/brown-bear-printed-sweater.jpg 200w,
+                    https://localhost/prestashop/21-default_md/brown-bear-printed-sweater.jpg 320w,
+                    https://localhost/prestashop/21-product_main/brown-bear-printed-sweater.jpg 720w"
+                  sizes="(min-width: 1300px) 320px, (min-width: 768px) 120px, 50vw"
+                  src="https://localhost/prestashop/21-default_md/brown-bear-printed-sweater.jpg"
+                  width="320"
+                  height="320"
+                  loading="lazy"
+                  alt="Brown bear printed sweater"
+                  title="Brown bear printed sweater"
+                  data-full-size-image-url="https://localhost/prestashop/21-home_default/brown-bear-printed-sweater.jpg"
+                >
+              </picture>
+            
+            
+              <button class="product-miniature__quickview_touch btn js-quickview" data-link-action="quickview">
+                <i class="material-icons">&#xE417;</i>
+              </button>
+            
+          </div>
+        
+      </a>
+
+      
+        <div class="product-miniature__infos card-body">
+          
+            <div class="product-miniature__quickview">
+              <button class="product-miniature__quickview_button btn btn-link js-quickview btn-with-icon" data-link-action="quickview">
+                <i class="material-icons" aria-hidden="true">&#xE417;</i>
+                Vista rápida
+              </button>
+            </div>
+          
+
+          <div class="product-miniature__infos__top">
+            
+              <a href="https://localhost/prestashop/2-9-brown-bear-printed-sweater.html#/1-tamano-s"><p class="product-miniature__title">Hummingbird printed sweater</p></a>
+            
+          </div>
+
+          <div class="product-miniature__infos__bottom">
+            
+              <div class="product-miniature__variants">
+                              </div>
+            
+
+            
+              
+<div class="product-list-reviews" data-id="2" data-url="https://localhost/prestashop/module/productcomments/CommentGrade">
+  <div class="grade-stars small-stars"></div>
+  <div class="comments-nb"></div>
+</div>
+
+            
+
+            <div class="product-miniature__prices">
+              
+                                  
+
+                  <span class="product-miniature__price" aria-label="Precio">
+                                                              28,72 $
+                                      </span>
+
+                  
+
+                  
+                              
+
+              
+                                  <div class="product-miniature__discount-price">
+                                          
+
+                      <span class="product-miniature__regular-price" aria-label="Precio base">35,90 $</span>
+                                      </div>
+                              
+            </div>
+
+                          <form action="https://localhost/prestashop/carrito" method="post" class="d-flex flex-wrap flex-md-nowrap gap-3 align-items-center mt-3">
+                <input type="hidden" value="2" name="id_product">
+
+                <input type="hidden" name="token" value="f6a8925cbe2e7343cf8be445b44d9ded" />
+
+                <div class="quantity-button js-quantity-button w-100 w-sm-auto">
+                  
+
+    
+<div class="input-group flex-nowrap mb-0">
+  <button role="button" aria-label="decrement" class="btn decrement js-decrement-button" type="button">
+    <i class="material-icons" aria-hidden="true">&#xE15B;</i>
+    <i class="material-icons confirmation d-none">&#xE5CD;</i>
+    <div class="spinner-border spinner-border-sm align-middle d-none" role="status"></div>
+  </button>
+
+  <input
+          id="quantity_wanted_2"
+          value="1"
+          min="1"
+              class="form-control"
+      name="qty"
+      aria-label="Cantidad"
+      type="text"
+      inputmode="numeric"
+      pattern="[0-9]*"
+      value="1"
+      min="1"
+      />
+
+  <button role="button" aria-label="increment" class="btn increment js-increment-button" type="button">
+    <i class="material-icons" aria-hidden="true">&#xE145;</i>
+    <i class="material-icons confirmation d-none">&#xE5CA;</i>
+    <div class="spinner-border spinner-border-sm align-middle d-none" role="status"></div>
+  </button>
+</div>
+                </div>
+
+                <button data-button-action="add-to-cart" class="btn btn-primary flex-grow-1 flex-md-grow-0">
+                  <i class="material-icons" aria-hidden="true">&#xe854;</i>
+                  <span class="visually-hidden">Añadir al carrito</span>
+                </button>
+              </form>
+                      </div>
+        </div>
+      
+    </div>
+  </article>
+
+      
+
+  <article
+    class="product-miniature js-product-miniature col-12 col-xs-6 col-lg-4 col-xl-3"
+    data-id-product="1"
+    data-id-product-attribute="1"
+  >
+    <div class="card">
+      <a href="https://localhost/prestashop/1-1-hummingbird-printed-t-shirt.html#/1-tamano-s/8-color-blanco" class="product-miniature__link">
+        
+  <ul class="product-flags js-product-flags">
+          <li class="badge discount">-20%</li>
+          <li class="badge new">Nuevo</li>
+      </ul>
+
+
+        
+          <div class="product-miniature__image-container thumbnail-container">
+                          <picture>
+                
+                
+                <img
+                  class="product-miniature__image card-img-top"
+                  srcset="
+                    https://localhost/prestashop/1-default_xs/hummingbird-printed-t-shirt.jpg 120w,
+                    https://localhost/prestashop/1-default_m/hummingbird-printed-t-shirt.jpg 200w,
+                    https://localhost/prestashop/1-default_md/hummingbird-printed-t-shirt.jpg 320w,
+                    https://localhost/prestashop/1-product_main/hummingbird-printed-t-shirt.jpg 720w"
+                  sizes="(min-width: 1300px) 320px, (min-width: 768px) 120px, 50vw"
+                  src="https://localhost/prestashop/1-default_md/hummingbird-printed-t-shirt.jpg"
+                  width="320"
+                  height="320"
+                  loading="lazy"
+                  alt="Hummingbird printed t-shirt"
+                  title="Hummingbird printed t-shirt"
+                  data-full-size-image-url="https://localhost/prestashop/1-home_default/hummingbird-printed-t-shirt.jpg"
+                >
+              </picture>
+            
+            
+              <button class="product-miniature__quickview_touch btn js-quickview" data-link-action="quickview">
+                <i class="material-icons">&#xE417;</i>
+              </button>
+            
+          </div>
+        
+      </a>
+
+      
+        <div class="product-miniature__infos card-body">
+          
+            <div class="product-miniature__quickview">
+              <button class="product-miniature__quickview_button btn btn-link js-quickview btn-with-icon" data-link-action="quickview">
+                <i class="material-icons" aria-hidden="true">&#xE417;</i>
+                Vista rápida
+              </button>
+            </div>
+          
+
+          <div class="product-miniature__infos__top">
+            
+              <a href="https://localhost/prestashop/1-1-hummingbird-printed-t-shirt.html#/1-tamano-s/8-color-blanco"><p class="product-miniature__title">Hummingbird printed t-shirt</p></a>
+            
+          </div>
+
+          <div class="product-miniature__infos__bottom">
+            
+              <div class="product-miniature__variants">
+                                  <div class="variant-links">
+      <a href="https://localhost/prestashop/1-1-hummingbird-printed-t-shirt.html#/1-tamano-s/8-color-blanco"
+       class="color"
+       title="Blanco"
+       aria-label="Blanco"
+       style="background-color: #ffffff"    ></a>
+      <a href="https://localhost/prestashop/1-2-hummingbird-printed-t-shirt.html#/1-tamano-s/11-color-negro"
+       class="color"
+       title="Negro"
+       aria-label="Negro"
+       style="background-color: #434A54"    ></a>
+  
+  <span class="js-count count"></span>
+</div>
+                              </div>
+            
+
+            
+              
+<div class="product-list-reviews" data-id="1" data-url="https://localhost/prestashop/module/productcomments/CommentGrade">
+  <div class="grade-stars small-stars"></div>
+  <div class="comments-nb"></div>
+</div>
+
+            
+
+            <div class="product-miniature__prices">
+              
+                                  
+
+                  <span class="product-miniature__price" aria-label="Precio">
+                                                              19,12 $
+                                      </span>
+
+                  
+
+                  
+                              
+
+              
+                                  <div class="product-miniature__discount-price">
+                                          
+
+                      <span class="product-miniature__regular-price" aria-label="Precio base">23,90 $</span>
+                                      </div>
+                              
+            </div>
+
+                          <form action="https://localhost/prestashop/carrito" method="post" class="d-flex flex-wrap flex-md-nowrap gap-3 align-items-center mt-3">
+                <input type="hidden" value="1" name="id_product">
+
+                <input type="hidden" name="token" value="f6a8925cbe2e7343cf8be445b44d9ded" />
+
+                <div class="quantity-button js-quantity-button w-100 w-sm-auto">
+                  
+
+    
+<div class="input-group flex-nowrap mb-0">
+  <button role="button" aria-label="decrement" class="btn decrement js-decrement-button" type="button">
+    <i class="material-icons" aria-hidden="true">&#xE15B;</i>
+    <i class="material-icons confirmation d-none">&#xE5CD;</i>
+    <div class="spinner-border spinner-border-sm align-middle d-none" role="status"></div>
+  </button>
+
+  <input
+          id="quantity_wanted_1"
+          value="1"
+          min="1"
+              class="form-control"
+      name="qty"
+      aria-label="Cantidad"
+      type="text"
+      inputmode="numeric"
+      pattern="[0-9]*"
+      value="1"
+      min="1"
+      />
+
+  <button role="button" aria-label="increment" class="btn increment js-increment-button" type="button">
+    <i class="material-icons" aria-hidden="true">&#xE145;</i>
+    <i class="material-icons confirmation d-none">&#xE5CA;</i>
+    <div class="spinner-border spinner-border-sm align-middle d-none" role="status"></div>
+  </button>
+</div>
+                </div>
+
+                <button data-button-action="add-to-cart" class="btn btn-primary flex-grow-1 flex-md-grow-0">
+                  <i class="material-icons" aria-hidden="true">&#xe854;</i>
+                  <span class="visually-hidden">Añadir al carrito</span>
+                </button>
+              </form>
+                      </div>
+        </div>
+      
+    </div>
+  </article>
+
+  </div>
+        <div class="sale-products-footer text-center">
+            <a class="all-product-link btn btn-outline-primary" href="https://localhost/prestashop/productos-rebajados">
+                Todas los productos en oferta<i class="material-icons rtl-flip" aria-hidden="true">&#xE315;</i>
+            </a>
+        </div>
+    </div>
+</section>
+<?php }
+}
