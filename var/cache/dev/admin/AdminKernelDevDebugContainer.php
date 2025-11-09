@@ -16,7 +16,7 @@ if (!\class_exists(AdminKernelDevDebugContainer::class, false)) {
 
 return new \ContainerUwVBGd4\AdminKernelDevDebugContainer([
     'container.build_hash' => 'UwVBGd4',
-    'container.build_id' => '2be25fa1',
-    'container.build_time' => 1762709249,
+    'container.build_id' => 'd7f4e7af',
+    'container.build_time' => 1762712026,
     'container.runtime_mode' => \in_array(\PHP_SAPI, ['cli', 'phpdbg', 'embed'], true) ? 'web=0' : 'web=1',
 ], __DIR__.\DIRECTORY_SEPARATOR.'ContainerUwVBGd4');
